@@ -3,6 +3,10 @@
 A shared playlist with a story behind every song. People add a Spotify track with a short comment,
 openly or anonymously; the track goes to the top of one common playlist, and others can read, like and follow.
 
+🎧 **[Press play on the PQU playlist](https://open.spotify.com/playlist/3mEUeOMTlAlPnJAABwJSNV)**:
+a mixed, worldwide playlist built with this app. Adding songs may be on pause, but listening isn't.
+Hit shuffle and see whose taste surprises you.
+
 > **Note on Spotify:** Spotify has restricted access to its Developer APIs. With a new or
 > development-mode app, search, track lookup and playlist changes may be refused, which stops
 > adding songs. Check the current rules in Spotify's developer documentation before relying on it.
