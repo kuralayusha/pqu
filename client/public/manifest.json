@@ -1,0 +1,40 @@
+{
+  "name": "PQU – Listen. Feel. Share.",
+  "short_name": "PQU",
+  "description": "Share your emotions through songs. Connect with a community that listens beyond the lyrics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#172B4D",
+  "theme_color": "#172B4D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/pqu-croped.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/pqu-croped.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/pqu_playlist.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["music", "entertainment", "social"],
+  "lang": "en-US",
+  "screenshots": [
+    {
+      "src": "/pqu_playlist.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}
