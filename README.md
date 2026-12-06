@@ -81,4 +81,4 @@ reactions, follows and streaks. There is no activity tracking.
 
 ## License
 
-MIT
+[MIT](LICENSE)
